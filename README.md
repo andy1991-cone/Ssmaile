@@ -69,7 +69,7 @@ Proyek ini bersifat open-source dan dapat dikembangkan sesuai kebutuhan.
 
 ## 👤 Author
 
-Dikembangkan oleh [Nama Kamu]
+Dikembangkan oleh [aryandinoer]
 
 Jika proyek ini membantu, jangan lupa ⭐ repository ini!ì
 const int lampLeft = 9;
